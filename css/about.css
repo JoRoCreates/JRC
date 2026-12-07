@@ -1,0 +1,44 @@
+/* ABOUT PAGE */
+
+.about-content {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px 32px;
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.about-image {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.about-text h2 {
+  font-size: 2rem;
+}
+
+.about-text p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin: 20px auto;
+    padding: 20px;
+  }
+
+  .about-image {
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}

@@ -6,39 +6,50 @@
 
     <title>Jo Ro Creates</title>
 
-    <link rel="stylesheet" href="styles.css" />
-
     <link rel="preconnect" href="https://fonts.googleapis.com" />
-
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <link
-      href="https://fonts.googleapis.com/css2?family=Caprasimo&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Caprasimo&family=DM+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/home.css" />
   </head>
 
   <body>
     <header class="header">
-      <!-- <img class="logo" src="images/logo.png" alt="Jo RO Creates Logo" /> -->
-
       <h1>Jo Ro Creates</h1>
 
       <nav class="tabs">
-        <button class="tab active" data-file="prints">Prints</button>
-
-        <button class="tab" data-file="originals">Originals</button>
-
-        <!-- <button class="tab" data-file="portfolio">Portfolio</button> -->
-
-        <!-- <button class="tab" data-file="accessories">Accessories</button> -->
+        <a href="index.html" class="tab active">Home</a>
+        <a href="gallery.html" class="tab">Prints & Originals</a>
+        <a href="about.html" class="tab">About the Artist</a>
       </nav>
     </header>
 
     <main>
-      <section id="card-container" class="card-container"></section>
+      <section class="home-content">
+        <div class="home-text">
+          <h2>Welcome to Jo Ro Creates!</h2>
+
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipiscing elit. Dolor nihil
+            libero eum magna quidem occaecat odio. Lorem laborum nobis nisi
+            deserunt pariatur. Labore facilis nulla aute ipsum in. Sed nam
+            voluptate omnis nisi maxime laboris ut deserunt atque.
+          </p>
+
+          <p>Sed nam voluptate omnis nisi maxime laboris ut deserunt atque.</p>
+        </div>
+      </section>
     </main>
 
-    <script src="scripts.js"></script>
+    <footer class="footer">© <span id="year"></span> Jo Ro Creates</footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
   </body>
 </html>

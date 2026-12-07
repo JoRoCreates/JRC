@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Prints & Originals | Jo Ro Creates</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caprasimo&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/gallery.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <h1>Jo Ro Creates</h1>
+
+      <nav class="tabs">
+        <a href="index.html" class="tab">Home</a>
+        <button class="tab active" data-file="prints">Prints</button>
+        <button class="tab" data-file="originals">Originals</button>
+        <a href="about.html" class="tab">About the Artist</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="card-container" class="card-container"></section>
+    </main>
+
+    <footer class="footer">© <span id="year"></span> Jo Ro Creates</footer>
+
+    <script src="js/gallery.js"></script>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
