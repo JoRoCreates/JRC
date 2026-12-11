@@ -16,7 +16,7 @@
     />
 
     <link rel="stylesheet" href="css/styles.css" />
-    <link rel="stylesheet" href="css/home.css" />
+    <link rel="stylesheet" href="css/gallery.css" />
   </head>
 
   <body>
@@ -24,30 +24,20 @@
       <h1>Jo Ro Creates</h1>
 
       <nav class="tabs">
-        <a href="index.html" class="tab active">Home</a>
-        <a href="gallery.html" class="tab">Prints & Originals</a>
+        <button class="tab active" data-file="prints">Prints</button>
+        <button class="tab" data-file="originals">Originals</button>
+        <button class="tab" data-file="stickers">Stickers</button>
         <a href="about.html" class="tab">About the Artist</a>
       </nav>
     </header>
 
     <main>
-      <section class="home-content">
-        <div class="home-text">
-          <h2>Welcome to Jo Ro Creates!</h2>
-
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipiscing elit. Dolor nihil
-            libero eum magna quidem occaecat odio. Lorem laborum nobis nisi
-            deserunt pariatur. Labore facilis nulla aute ipsum in. Sed nam
-            voluptate omnis nisi maxime laboris ut deserunt atque.
-          </p>
-
-          <p>Sed nam voluptate omnis nisi maxime laboris ut deserunt atque.</p>
-        </div>
-      </section>
+      <section id="card-container" class="card-container"></section>
     </main>
 
     <footer class="footer">© <span id="year"></span> Jo Ro Creates</footer>
+
+    <script src="js/gallery.js"></script>
 
     <script>
       document.getElementById("year").textContent = new Date().getFullYear();
