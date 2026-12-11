@@ -99,6 +99,22 @@ h3 {
   font-size: 0.9rem;
 }
 
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+.social-icons a {
+  text-decoration: none;
+  color: #555;
+  font-size: 24px;
+  transition: color 0.3s ease;
+}
+.social-icons a:hover {
+  color: #007bff;
+}
+
 /* MOBILE */
 
 @media (max-width: 700px) {
